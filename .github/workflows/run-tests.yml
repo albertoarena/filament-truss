@@ -47,6 +47,15 @@ jobs:
       # tests/Pages/SchemaPageRenderTest.php compares it against the Truss
       # release that actually resolved. Pinning here would hide the upgrade that
       # breaks the page, which is the one thing this suite exists to catch early.
+      # Temporary, PHP 8.2 only. Advisory PKSA-fzw3-cjhk-3239 (openspout ODS and
+      # XLSX readers) covers every openspout 4.x up to 4.33.0, and the fixed
+      # 4.33.1 needs PHP 8.3, so Composer's advisory blocking leaves Filament 5
+      # uninstallable on 8.2. This package never reads spreadsheets. Remove this
+      # step once openspout ships a fixed release that runs on PHP 8.2.
+      - name: Ignore the openspout advisory on PHP 8.2
+        if: matrix.php == '8.2'
+        run: composer config audit.ignore --json '["PKSA-fzw3-cjhk-3239"]'
+
       - name: Install dependencies
         run: |
           composer require "laravel/framework:${{ matrix.laravel }}" "orchestra/testbench:${{ matrix.testbench }}" --no-interaction --no-update
