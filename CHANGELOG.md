@@ -9,6 +9,16 @@ Entries say what changed and what it means for you. The reasoning behind a chang
 lives in its commit, and the decisions behind a feature in
 [`docs/DECISIONS.md`](docs/DECISIONS.md).
 
+## [Unreleased]
+
+### Development
+
+- CI only, nothing shipped changed. The PHP 8.2 test job ignores openspout
+  advisory PKSA-fzw3-cjhk-3239 until openspout ships a fix that runs on PHP 8.2,
+  because the only fixed release needs PHP 8.3 and Filament 5 could not be
+  installed on 8.2 otherwise. The frontend job runs on Node 24, and vite is at
+  8.4.4.
+
 ## [1.1.0] - 2026-10-28
 
 ### Added
