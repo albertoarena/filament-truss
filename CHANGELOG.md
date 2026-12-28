@@ -16,8 +16,9 @@ lives in its commit, and the decisions behind a feature in
 - CI only, nothing shipped changed. The PHP 8.2 test job ignores openspout
   advisory PKSA-fzw3-cjhk-3239 until openspout ships a fix that runs on PHP 8.2,
   because the only fixed release needs PHP 8.3 and Filament 5 could not be
-  installed on 8.2 otherwise. The frontend job runs on Node 24, and vite is at
-  8.4.4.
+  installed on 8.2 otherwise. The frontend job runs on Node 24, vite is at
+  8.4.4 and vitest at 5.1.2, and the setup-node and setup-php actions are at
+  7.2.0 and 2.41.0. Dependabot now runs monthly instead of weekly.
 
 ## [1.1.0] - 2026-10-28
 

@@ -8,7 +8,7 @@
 Filament panel, built on `albertoarena/laravel-truss`. Structure only, no data is
 ever exposed.
 **License:** MIT
-**Status:** Released and public. Latest is `v1.0.1`, on Packagist. See
+**Status:** Released and public. Latest is `v1.1.0`, on Packagist. See
 `CHANGELOG.md`.
 
 ## Stack
