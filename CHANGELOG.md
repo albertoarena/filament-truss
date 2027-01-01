@@ -13,8 +13,9 @@ lives in its commit, and the decisions behind a feature in
 
 ### Development
 
-- CI only, nothing shipped changed. The PHP 8.2 test job ignores openspout
-  advisory PKSA-fzw3-cjhk-3239 until openspout ships a fix that runs on PHP 8.2,
+- CI only, nothing shipped changed. The PHP 8.2 test job ignores four openspout
+  advisories (PKSA-fzw3-cjhk-3239, PKSA-9jxj-4k5r-h64d, PKSA-q68c-y5mx-rvtm and
+  PKSA-ksz1-8djv-qfc9) until openspout ships a fix that runs on PHP 8.2,
   because the only fixed release needs PHP 8.3 and Filament 5 could not be
   installed on 8.2 otherwise. The frontend job runs on Node 24, vite is at
   8.4.4 and vitest at 5.1.2, and the setup-node and setup-php actions are at
